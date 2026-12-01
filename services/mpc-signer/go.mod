@@ -13,7 +13,7 @@ require (
 	github.com/btcsuite/btcd v0.20.1-beta
 	github.com/btcsuite/btcd/btcec/v2 v2.3.4
 	github.com/btcsuite/btcutil v1.0.2
-	github.com/codenotary/immudb v1.11.2
+	github.com/codenotary/immudb v1.12.1
 	github.com/decred/dcrd/dcrec/edwards/v2 v2.0.4
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/mux v1.8.1
